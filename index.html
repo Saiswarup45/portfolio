@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saiswarup Swain .python Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <script src="http://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script> -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-regular fa-circle-xmark" onclick="closemenu()"></i>
+                
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header_text">
+            <p>Aspiring software Developer</p>
+            <h1>Hii ...I am <span>Saiswarup Swain</span> <br>I am a Java Developer</h1>
+        </div>
+        </div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="ac1">
+                    <img src="images/sai.jpeg" alt="">
+                </div>
+                <div class="ac2">
+                    <h1 class="st">About Me</h1>
+                    <p> I am a fresher software developer with a strong interest in building reliable and efficient applications. I enjoy coding in Java and Python and focus on writing clean, structured, and maintainable code. I am eager to learn, improve my skills, and work on real-world software projects.</p>
+                    <div class="tt">
+                        <p class="tls active-link" onclick="opentab('skills')"> Skills</p>
+                        <p class="tls" onclick="opentab('educations')"> Educations</p>
+                    </div>
+                    <div class="tcs active-tab" id="skills">
+                        <ul>
+                            <li>java</li>
+                            <li>python</li>
+                            <li>MERN stack</li>
+                        </ul>
+                    </div>
+                     <div class="tcs" id="educations">
+                        <ul>
+                            <li><span>2022-2026</span><br>B-Tech(CSE) at ABIT ,Cuttack</li>
+                            <li><span>2020-2021</span><br>+2(science) at SVM keshavdham ,Cuttack</li>
+                            <li><span>2019</span><br>10th at SVM Keshavdham</li>
+                            
+                    
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- portfolio -->
+     <div id="projects">
+        <div class="container">
+            <h1 class="st">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/attendance.jpg" alt="">
+                    <div class="layer">
+                        <h3>Attendance through Face Recognition</h3>
+                        <p>Attendance through face recognition uses biometric technology to identify individuals by their facial features, automatically logging their presence in real-time.</p>
+
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/ec.jpeg" alt="">
+                    <div class="layer">
+                        <h3>E-commerce website</h3>
+                        <p>developed a functional e-commerce website that allows users to browse products, view details, and place orders through a clean and user-friendly interface.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+
+
+
+    <!-------contact-->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p>saiswarup825@gmail.com</p>
+                    <p>8926214623</p>
+                    
+                     <div class="social-icons">
+    <a href="https://www.facebook.com/share/18M9DQeztw/" aria-label="Facebook" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://x.com/SaiswarupSwain" aria-label="X (Twitter)" target="_blank">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank">
+        <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+    <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+<a href="images/sai-cv (1).pdf" download="" class="botton botton1"> Get CV</a>
+
+                </div>
+                <!-- <div class="contact-right"></div> -->
+                 <section id="contact" class="contact">
+  <div class="contact-card">
+    <h2>Contact Me</h2>
+
+    <form name="submit-to-google-sheet">
+      <label>Name</label>
+      <input type="text" placeholder="Your name" />
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email" />
+
+      <label>Message</label>
+      <textarea placeholder="Write your message"></textarea>
+
+      <button type="submit">Send Message</button>
+      <p class="form-msg"></p>
+    </form>
+  </div>
+</section>
+                 
+
+            </div>
+        </div>
+    </div>
+    <script>
+        var tls = document.getElementsByClassName("tls")
+        var tcs = document.getElementsByClassName("tcs")
+        function opentab(tabname){
+            for(tl of tls){
+                tl.classList.remove("active-link")
+            }
+            for(tc of tcs){
+                tc.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link")
+            document.getElementById(tabname).classList.add("active-tab")
+        }
+    </script>
+    <script>
+        var sidemen = documment.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right = "0";
+
+        }
+        function closemenu(){
+            sidemenu.style = "-200px"
+        }
+        
+          
+    
+        
+        
+    </script>
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbznhp20lfar2os3MKC_EizxMGwGkSZEyieABQfWh4o4TFu_d2peLxP2YO2owY4k5vMwcQ/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg=document.getElementById("msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response =>{
+        msg.innerHTML="Message sent succesfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+<script src="index.js"></script>
+
+</body>
+</html>
